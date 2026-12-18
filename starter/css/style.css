@@ -1,0 +1,68 @@
+/* Bài S1: Bảng màu dễ đọc cho trang vườn rau cộng đồng Luống Xanh. */
+
+body {
+  background-color: #f7f9f2;
+  color: #18261a;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.site-name {
+  color: #1e5631;
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h1 {
+  color: #1e5631;
+  font-size: 28px;
+  line-height: 1.3;
+}
+
+h2 {
+  color: #1e5631;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+nav a {
+  color: #1e5631;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.harvest-item {
+  color: #8a4b08;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+main a {
+  color: #1e5631;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+th {
+  color: #1e5631;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: left;
+}
+
+td {
+  font-size: 18px;
+}
+
+aside p {
+  font-size: 18px;
+  font-style: italic;
+}
+
+footer p {
+  color: #4e5d4e;
+  font-size: 18px;
+}
